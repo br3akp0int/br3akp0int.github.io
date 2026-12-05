@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Security Architecture, Defensive Engineering & Software Supply Chain Integrity." />
+  <title>0xCC // Security Architecture & Research</title>
+  <link rel="icon" type="image/svg+xml" href="assets/sigil.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#" class="brand">
+      <img src="assets/sigil.svg" alt="Cryptographic Node Sigil" class="sigil" />
+      <span class="mono">INT3 // ARCH</span>
+    </a>
+    <nav class="nav-links mono">
+      <a href="#focus">01. Focus</a>
+      <a href="#research">02. Research</a>
+      <a href="#podcast">03. Broadcast</a>
+      <a href="#verify">04. Verify</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="status-pill mono">
+        <span class="pulse-dot"></span>
+        <span>ATTESTATION: VERIFIED // ROOT OF TRUST ACTIVE</span>
+      </div>
+      
+      <h1>Engineering Verifiable Trust Boundaries in Autonomous Systems.</h1>
+      
+      <p class="subtitle">
+        Principal Security Architect specializing in defensive systems engineering, 
+        cryptographic software supply chain provenance, and securing agentic AI workflows.
+      </p>
+
+      <div class="cta-group">
+        <a href="#research" class="btn btn-primary mono">Explore Advisories & Talks</a>
+        <a href="#verify" class="btn btn-secondary mono">PGP / Attestation Keys</a>
+      </div>
+
+      <!-- Architecture Telemetry Card -->
+      <div class="telemetry-card mono">
+        <div class="card-header">
+          <span>SYSTEM_BOUNDARY_SPEC.JSON</span>
+          <span class="badge">IMMUTABLE</span>
+        </div>
+        <pre><code>{
+  "architecture": ["Zero-Trust CI/CD", "Measured Boot / vTPM", "Linux IMA"],
+  "ai_security":  ["Agentic Guardrails", "Model Provenance", "Deterministic Policy"],
+  "advisory":     ["BlackHat Review Board", "Conference Keynotes", "Training"]
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- Core Focus Areas -->
+    <section id="focus" class="section">
+      <div class="section-label mono">// 01. ARCHITECTURAL PILLARS</div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-index mono">01</div>
+          <h3>Supply Chain Provenance</h3>
+          <p>
+            Designing self-healing golden image pipelines backed by cryptographic attestations, 
+            UEFI Secure Boot, and hardware-rooted integrity verification.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index mono">02</div>
+          <h3>Agentic & LLM Security</h3>
+          <p>
+            Isolating untrusted model dependencies, enforcing identity boundaries in multi-agent 
+            orchestration, and hardening automated CI/CD decision engines.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index mono">03</div>
+          <h3>Defensive Engineering</h3>
+          <p>
+            Replacing superficial compliance checklists with high-signal telemetry, 
+            runtime kernel enforcement, and resilient distributed system design.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Research & Talks -->
+    <section id="research" class="section">
+      <div class="section-label mono">// 02. BRIEFINGS & PUBLICATIONS</div>
+      <div class="list-container">
+        <div class="list-row">
+          <span class="row-year mono">2026</span>
+          <div class="row-content">
+            <h4>Beyond the Golden Image: A Self-Healing Image Supply Chain</h4>
+            <p>Technical Briefing — Cryptographic build provenance, Witness attestations, and automated drift remediation.</p>
+          </div>
+          <span class="row-tag mono">ARCHITECTURE</span>
+        </div>
+
+        <div class="list-row">
+          <span class="row-year mono">2026</span>
+          <div class="row-content">
+            <h4>Review Board & Locknote Panel: AI & Agentic Security Research Gaps</h4>
+            <p>BlackHat Review Board — Evaluating offensive and defensive frontiers in autonomous systems.</p>
+          </div>
+          <span class="row-tag mono">KEYNOTE / PANEL</span>
+        </div>
+
+        <div class="list-row">
+          <span class="row-year mono">2026</span>
+          <div class="row-content">
+            <h4>Hands-On Security Architecture Intensive</h4>
+            <p>2-Day Practitioner Workshop — Threat modeling, trust boundary decomposition, and verifiable controls.</p>
+          </div>
+          <span class="row-tag mono">TRAINING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Podcast / Media -->
+    <section id="podcast" class="section">
+      <div class="section-label mono">// 03. SIGNAL & BROADCAST</div>
+      <div class="feature-banner">
+        <div>
+          <h3>Breakpoint Security Podcast</h3>
+          <p>
+            Deep-dive technical conversations on defensive engineering, supply chain incidents, 
+            and security research methodology with practitioners and review board members.
+          </p>
+        </div>
+        <a href="https://youtube.com/@breakpointsecuritypodcast" target="_blank" rel="noopener noreferrer" class="btn btn-primary mono">
+          Watch Episodes &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Cryptographic Verification -->
+    <section id="verify" class="section">
+      <div class="section-label mono">// 04. CRYPTOGRAPHIC IDENTITY & CONTACT</div>
+      <div class="verify-box mono">
+        <div>
+          <span class="dim">PGP FINGERPRINT:</span>
+          <code id="pgp-key">4F9A 8C2E 11D0 7B34 E902  9A1C 0xCC 4410 882B F109</code>
+        </div>
+        <button id="copy-btn" class="btn btn-secondary">Copy Fingerprint</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mono">
+    <span>STATIC BUILD </span>
+    <div class="social-links">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://youtube.com/@breakpointsecuritypodcast" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html
