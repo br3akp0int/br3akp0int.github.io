@@ -1,0 +1,5 @@
+title: My Site
+description: Low-maintenance static site
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-remote-theme
