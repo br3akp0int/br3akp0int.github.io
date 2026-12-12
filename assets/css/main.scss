@@ -1,0 +1,428 @@
+---
+---
+
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.img-shadow {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 0 28px 6px rgba(255, 255, 255, 0.30) !important;
+  display: block;
+  margin: 2rem auto;
+}
+
+.community-teaser {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  object-position: center;
+}
+
+html {
+  font-size: 16px;
+
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+
+  @include breakpoint($large) {
+    font-size: 18px;
+  }
+
+  @include breakpoint($x-large) {
+    font-size: 18px;
+  }
+}
+
+.author__urls.social-icons,
+.page__footer-follow .social-icons {
+  .fa-youtube { color: #ff0000; }
+  .fa-linkedin,
+  .fa-linkedin-in { color: #0a66c2; }
+  .fa-github { color: #f0f6fc; }
+  .fa-x-twitter,
+  .fa-square-x-twitter { color: #ffffff; }
+}
+
+.platform-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1rem;
+  margin: 1.75em 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+    height: 100%;
+    padding: 1rem 0.75rem;
+    color: #fff6fb;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid rgba(255, 246, 251, 0.18);
+    border-radius: 8px;
+
+    &:hover {
+      color: #f21368;
+      border-color: #f21368;
+    }
+  }
+
+  i {
+    font-size: 1.75rem;
+    line-height: 1;
+  }
+
+  span {
+    font-size: 0.8rem;
+    line-height: 1.3;
+  }
+}
+
+.session-player {
+  margin-top: 2rem;
+
+  iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+}
+
+.talk-list {
+  article {
+    margin: 0 0 1.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(255, 246, 251, 0.18);
+  }
+
+  .talk-meta {
+    margin-bottom: 0.25rem;
+    color: #f21368;
+    font-size: 0.85rem;
+  }
+
+  h3 {
+    margin-bottom: 0.35rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  .talk-actions .btn + .btn {
+    margin-left: 0.5rem;
+  }
+}
+
+/* Modern Dark Code Blocks with Apple SF Mono & Matrix Green */
+div.highlighter-rouge,
+figure.highlight {
+  background-color: #0d1117 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 3px solid rgba(255, 255, 255, 0.65);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.85), 0 0 20px rgba(255, 255, 255, 0.08);
+  margin: 1.5rem 0;
+  overflow: hidden;
+
+  pre.highlight,
+  code {
+    background-color: #0d1117 !important; /* Dark background */
+    color: #00ff41 !important; /* Matrix neon green */
+    font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+    font-size: 0.96em !important; /* Slightly larger than default */
+    line-height: 1.65;
+  }
+
+  pre {
+    padding: 1.1rem 1.35rem;
+    margin: 0;
+  }
+}
+
+/* Inline `code` inside paragraphs and lists */
+p > code,
+li > code,
+td > code {
+  background-color: transparent !important;
+  color: #00ff41 !important;
+  border: none !important;
+  border-radius: 5px;
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 0.94em !important;
+  font-weight: 500 !important;
+  padding: 0.15em 0.45em;
+}
+
+/* ==========================================================================
+   HOME PAGE STORYLINE & HORIZONTAL CAROUSEL SHOWCASES (SLEEK / BORDERLESS)
+   ========================================================================== */
+
+   .hero-storyline {
+    background: transparent;
+    border: none;
+    border-left: 2px solid #00ff41;
+    padding: 0.25rem 0 0.25rem 1.5rem;
+    margin-bottom: 2.5rem;
+    max-width: 820px;
+  
+    .hero-kicker {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.8em;
+      font-weight: 400;
+      color: #00ff41;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.45rem;
+    }
+  
+    .hero-title {
+      font-size: 1.6em;
+      font-weight: 600;
+      line-height: 1.28;
+      color: #ffffff;
+      margin-top: 0;
+      margin-bottom: 0.9rem;
+    }
+  
+    p {
+      font-size: 0.94em;
+      line-height: 1.68;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 0.85rem;
+  
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+  
+  .showcase-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 2rem 0 0.95rem 0;
+  
+    h2 {
+      margin: 0;
+      font-family:  "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 1.15em;
+      font-weight: 400;
+      text-transform: none;
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      border-bottom: none;
+    }
+  
+    .showcase-all {
+      font-size: 0.84em;
+      font-weight: 500;
+      color: #00ff41;
+      text-decoration: none;
+  
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  /* Horizontal Swipe / Scroll-Snap Carousel Track */
+  .carousel-track {
+    display: flex;
+    gap: 1.15rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 0.85rem;
+    margin-bottom: 1.5rem;
+  
+    /* Sleek dark scrollbar */
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 255, 65, 0.4) #0d1117;
+  
+    &::-webkit-scrollbar {
+      height: 5px;
+    }
+  
+    &::-webkit-scrollbar-track {
+      background: #0d1117;
+      border-radius: 4px;
+    }
+  
+    &::-webkit-scrollbar-thumb {
+      background: rgba(0, 255, 65, 0.4);
+      border-radius: 4px;
+    }
+  }
+  
+  .showcase-card {
+    flex: 0 0 320px;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 1.35rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  
+    &:hover {
+      transform: translateY(-3px);
+      background-color: #1c2128;
+    }
+  
+    .card-tag {
+      display: inline-block;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.74em;
+      font-weight: 400;
+      color: #00ff41;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.55rem;
+    }
+  
+    h3 {
+      font-size: 1.02em;
+      font-weight: 600;
+      line-height: 1.38;
+      margin: 0 0 0.65rem 0;
+  
+      a {
+        color: #ffffff;
+        text-decoration: none;
+  
+        &:hover {
+          color: #00ff41;
+        }
+      }
+    }
+  
+    p {
+      font-size: 0.85em;
+      line-height: 1.58;
+      color: rgba(255, 255, 255, 0.76);
+      margin: 0 0 1.05rem 0;
+      flex-grow: 1;
+    }
+  
+    .card-cta {
+      font-size: 0.82em;
+      font-weight: 600;
+      color: #00ff41;
+      text-decoration: none;
+  
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .page__content h2[id],
+  .page__content h3[id],
+  .talk-entry[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+/* ==========================================================================
+   SPEAKING PAGE: RIGHT-HAND REVIEW BOARD SIDEBAR
+   ========================================================================== */
+
+   @media (min-width: 64em) {
+    .wide .page__content:has(.review-board-card) {
+      padding-right: 300px;
+    }
+
+    .wide .sidebar__right.sticky {
+      position: sticky;
+      top: 5.5rem;
+      float: right;
+      clear: none;
+      width: 260px;
+      margin-right: -300px;
+      z-index: 10;
+    }
+  }
+  
+  .review-board-card {
+    background-color: #161b22;
+    border-left: 2px solid #b44cff;
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    margin-bottom: 1.5rem;
+  
+    .nav__title {
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 1.2em;
+      font-weight: 700;
+      color: #b44cff;
+      background: transparent;
+      padding: 0 0 0.65rem 0;
+      margin: 0 0 0.75rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      text-transform: none;
+    }
+  }
+  
+  .review-board-list {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  
+    li {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  
+      &:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+    }
+  
+    .board-logo {
+      display: block;
+      height: 28px;
+      width: auto;
+      max-width: 100%;
+      margin-bottom: 0.4rem;
+      object-fit: contain;
+    }
+
+    .board-org {
+      font-size: 0.88em;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.3;
+      text-decoration: none;
+
+      &:hover {
+        color: #b44cff;
+      }
+    }
+  
+    .board-role {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.76em;
+      color: rgba(255, 255, 255, 0.68);
+      margin-top: 0.15rem;
+    }
+  }

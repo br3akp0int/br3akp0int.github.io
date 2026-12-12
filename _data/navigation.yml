@@ -1,9 +1,11 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
-    url: /about/
+  - title: "BLOG"
+    url: /blog/
+  - title: "SPEAKING"
+    url: /speaking/
+  - title: "ADVISORY & SERVICES"
+    url: /advisory/
+  - title: "COMMUNITIES"
+    url: /communities/
+  - title: "PODCAST"
+    url: /breakpoint/
