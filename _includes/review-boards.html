@@ -1,0 +1,16 @@
+<section class="subscribe-box review-boards" aria-labelledby="review-boards-heading">
+    <div class="subscribe-copy">
+      <h2 id="review-boards-heading">REVIEW BOARDS</h2>
+    </div>
+  
+    <ul class="review-board-list">
+      {% for board in page.review_boards %}
+      <li>
+        {% if board.logo %}
+        <img class="board-logo" src="{{ board.logo | relative_url }}" alt="{{ board.org }}">
+        {% endif %}
+        <a class="board-org" href="{{ board.url }}">{{ board.org }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>

@@ -13,6 +13,7 @@ tags:
   - ips
 ---
 
+
 This article presents some of the common checkpoints when reviewing Tipping Point IPS for an enterprise. Although, the points discussed could be configured/mis-configured for any IPS, this is not an exhaustive list.
 
 For the benefit of the reader, TIPPING POINT
@@ -236,3 +237,4 @@ Note: Look for the REDs in the configuration settings. Most of the times these a
 Path to look into : `IPS > Reports`
 
 Verifying the above would give you an overall idea of what kind of traffic is coming in and going out, network is prone to what kind connections and attack scenarios, if there are and how many attempts to overload the network bandwidth and if the network is capable to face it. These should cross checked for monitoring by the internal team and actions taken if any.
+

@@ -1,7 +1,4 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: single
 author_profile: true
 sidebar:
@@ -14,19 +11,21 @@ sidebar:
       [More about me →](/about/) · [Advisory →](/advisory/)
 ---
 
-<div class="hero-storyline">
-  <p class="hero-kicker">// BREAKING ASSUMPTIONS TO BUILD RESILIENT SYSTEMS</p>
-  <h1 class="hero-title">Security isn’t a gate at the end of the pipeline. It’s an architectural invariant.</h1>
-  <p>
-    Every system breaks at its unexamined assumptions. Early in my career, disassembling binaries, hunting kernel vulnerabilities, and testing trust boundaries, I saw how a single overlooked assumption could unravel an entire perimeter.
-  </p>
-  <p>
-    Over nearly two decades architecting enterprise platforms, cloud supply chains, and AI agent ecosystems, my focus shifted from finding individual bugs to <strong>eliminating whole classes of failure by design</strong>: self-healing golden images, designing practical software suplly chain security automation, and context-aware guardrails for AI platforms, that scale without slowing engineers down.
-  </p>
-  <p>
-    This site is my living notebook, bringing together deep-dive technical writing, conference talks, and conversations with security researchers & practitioners on the <em>Breakpoint Security Podcast</em>.
-  </p>
+<div class="hero-storyline" markdown="1">
+
+// BREAKING ASSUMPTIONS TO BUILD RESILIENT SYSTEMS
+{: .hero-kicker}
+
+# Continuous Security for Intelligent Systems 
+{: .hero-title}
+
 </div>
+Every system breaks at its unexamined assumptions. Early in my career, disassembling binaries, hunting kernel vulnerabilities, and testing trust boundaries, I saw how a single overlooked assumption could unravel an entire perimeter.
+
+Over nearly two decades architecting enterprise platforms, cloud supply chains, and AI agent ecosystems, my focus shifted from finding individual bugs to *eliminating whole classes of failure by design*: self-healing golden images, designing practical software supply chain security automation, and context-aware guardrails for AI platforms, that scale without slowing engineers down.
+
+This site is my living notebook, bringing together deep-dive technical writing, conference talks, and conversations with security researchers & practitioners on the **Breakpoint Security Podcast**.
+
 
 ---
 
@@ -39,7 +38,7 @@ sidebar:
   <article class="showcase-card">
     <span class="card-tag">Supply Chain Security</span>
     <h3><a href="/security/secrets-management-part-2/">SECRETS MANAGEMENT PART 2</a></h3>
-    <p>Implementing Secrets Management for your organization </p>
+    <p>Implementing Secrets Management for your organization</p>
     <a href="/security/secrets-management-part-2/" class="card-cta">Read Essay →</a>
   </article>
 
@@ -56,7 +55,6 @@ sidebar:
     <p>Walking through ring-0 memory corruption primitives and what kernel-level exploit mechanics teach us about modern isolation.</p>
     <a href="/security/windows-kernel-exploitation-using-hacksys/" class="card-cta">Read Essay →</a>
   </article>
-
 </div>
 
 ---

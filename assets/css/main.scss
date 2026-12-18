@@ -1,9 +1,25 @@
 ---
 ---
 
+@charset "utf-8";
 
+/* Override Minimal Mistakes' Neon skin pink (#f21368) before importing the theme */
+$primary-color: #39e58c;
+$link-color: #39e58c;
+$link-color-hover: mix(#ffffff, #39e58c, 25%);
+$link-color-visited: mix(#000000, #39e58c, 15%);
+$masthead-link-color: #ffffff;
+$masthead-link-color-hover: #39e58c;
+$navicon-link-color-hover: mix(#000000, #39e58c, 30%);
+$border-color: mix(#ffffff, #000000, 20%);
+$focus-color: #39e58c;
+
+/* 2. Import the default Neon skin and core Minimal Mistakes styles */
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
+
+/* 3. Your custom component CSS below */
+
 
 .img-shadow {
   border: none;
@@ -17,7 +33,16 @@
   width: 100%;
   height: 50vh;
   object-fit: cover;
-  object-position: center;
+  object-position: left center;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.community-excerpt {
+  font-size: 0.8em;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+  margin: 0.75rem 0 1.25rem;
 }
 
 html {
@@ -76,8 +101,8 @@ html {
     border-radius: 8px;
 
     &:hover {
-      color: #f21368;
-      border-color: #f21368;
+      color: #39e58c;
+      border-color: #39e58c;
     }
   }
 
@@ -112,7 +137,7 @@ html {
 
   .talk-meta {
     margin-bottom: 0.25rem;
-    color: #f21368;
+    color: #39e58c;
     font-size: 0.85rem;
   }
 
@@ -231,7 +256,7 @@ td > code {
     .showcase-all {
       font-size: 0.84em;
       font-weight: 500;
-      color: #00ff41;
+      color: #39e58c;
       text-decoration: none;
   
       &:hover {
@@ -252,7 +277,7 @@ td > code {
   
     /* Sleek dark scrollbar */
     scrollbar-width: thin;
-    scrollbar-color: rgba(0, 255, 65, 0.4) #0d1117;
+    scrollbar-color: #39e58c #0d1117;
   
     &::-webkit-scrollbar {
       height: 5px;
@@ -264,7 +289,7 @@ td > code {
     }
   
     &::-webkit-scrollbar-thumb {
-      background: rgba(0, 255, 65, 0.4);
+      background: #39e58c;
       border-radius: 4px;
     }
   }
@@ -291,7 +316,7 @@ td > code {
       font-family: "Courier New", Courier, monospace;
       font-size: 0.74em;
       font-weight: 400;
-      color: #00ff41;
+      color: #39e58c;
       letter-spacing: 0.03em;
       margin-bottom: 0.55rem;
     }
@@ -307,7 +332,7 @@ td > code {
         text-decoration: none;
   
         &:hover {
-          color: #00ff41;
+          color: #39e58c;
         }
       }
     }
@@ -323,7 +348,7 @@ td > code {
     .card-cta {
       font-size: 0.82em;
       font-weight: 600;
-      color: #00ff41;
+      color: #39e58c;
       text-decoration: none;
   
       &:hover {
@@ -337,6 +362,19 @@ td > code {
   .talk-entry[id] {
     scroll-margin-top: 5.5rem;
   }
+
+/* ==========================================================================
+   STICKY TOP NAVIGATION BAR (.masthead)
+   ========================================================================== */
+
+   .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #000000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
 
 /* ==========================================================================
    SPEAKING PAGE: RIGHT-HAND REVIEW BOARD SIDEBAR
@@ -385,8 +423,10 @@ td > code {
   
     li {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
       margin-bottom: 0.75rem;
       padding-bottom: 0.65rem;
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
@@ -402,12 +442,15 @@ td > code {
       display: block;
       height: 28px;
       width: auto;
-      max-width: 100%;
-      margin-bottom: 0.4rem;
+      max-width: 40%;
+      margin: 0;
       object-fit: contain;
+      flex: 0 0 auto;
     }
 
     .board-org {
+      margin-left: auto;
+      text-align: right;
       font-size: 0.88em;
       font-weight: 600;
       color: #ffffff;
@@ -426,3 +469,394 @@ td > code {
       margin-top: 0.15rem;
     }
   }
+
+/* ==========================================================================
+   SUBSTACK DARK-MODE SUBSCRIBE CTA CARD (COMPACT / HALF-SIZE)
+   ========================================================================== */
+
+   .subscribe-box {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+    background-color: #161b22;
+    border: 1px solid rgba(0, 217, 255, 0.35);
+    border-left: 3px solid #00d9ff;
+    border-radius: 6px;
+    padding: 0.72rem 1rem;
+    margin: 0.9rem 0 1.25rem 0;
+    box-shadow: 0 0 14px rgba(0, 217, 255, 0.08);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  
+    &:hover {
+      border-color: rgba(180, 76, 255, 0.65);
+      box-shadow: 0 0 16px rgba(180, 76, 255, 0.16);
+    }
+  
+    .subscribe-copy {
+      width: 100%;
+      min-width: 0;
+    }
+  
+    .subscribe-kicker {
+      display: inline-block;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.68em;
+      font-weight: 600;
+      color: #00d9ff;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.15rem;
+    }
+  
+    h2 {
+      margin: 0 0 0.2rem 0;
+      padding: 0;
+      border: none;
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 0.92em;
+      font-weight: 600;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+  
+    p {
+      font-size: 0.76em;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.75);
+      margin: 0;
+    }
+  }
+  
+  .sidebar__right.post-subscribe,
+  .sidebar__right.community-boards {
+    @media (min-width: 64em) {
+      top: 5.5rem;
+      width: 250px;
+      margin-inline-end: -340px;
+    }
+  }
+
+  .sidebar__right .subscribe-box {
+    margin: 0;
+  }
+
+  .sidebar__right .subscribe-form {
+    flex-direction: column;
+    align-items: stretch;
+
+    button[type="submit"] {
+      white-space: normal;
+    }
+  }
+
+  .subscribe-form {
+    display: flex;
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 0.45rem;
+    align-items: center;
+  
+    input[type="email"] {
+      flex: 1 1 80px;
+      min-width: 0;
+      background-color: #0d1117;
+      color: #ffffff;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.78em;
+      padding: 0.38rem 0.65rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+      margin: 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  
+      &::placeholder {
+        color: rgba(255, 255, 255, 0.42);
+      }
+  
+      &:focus {
+        outline: none;
+        border-color: #00d9ff;
+        box-shadow: 0 0 10px rgba(0, 217, 255, 0.28);
+      }
+    }
+  
+    button[type="submit"] {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      background: linear-gradient(135deg, #00d9ff, #b44cff);
+      color: #05070a;
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 0.76em;
+      font-weight: 700;
+      padding: 0.38rem 0.8rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+  
+      &:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 0 14px rgba(180, 76, 255, 0.45);
+      }
+    }
+  }
+  
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+
+/* ==========================================================================
+   ADVISORY & SERVICES PAGE: 2x2 SQUARE GRID & WORKSHOPS
+   ========================================================================== */
+
+   .adv-hero {
+    border-left: 3px solid #39e58c;
+    padding: 0.2rem 0 0.2rem 1.25rem;
+    margin-bottom: 1.75rem;
+  
+    .adv-kicker {
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 0.78em;
+      color: #39e58c;
+      margin: 0 0 0.35rem 0;
+    }
+  
+    .adv-title {
+      font-size: 1.38em;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #ffffff;
+      margin: 0 0 0.55rem 0;
+    }
+  
+    p {
+      font-size: 0.88em;
+      line-height: 1.58;
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0;
+    }
+  }
+  
+  /* Crisp 2x2 Square Grid for Core Advisory Areas (Titles Only) */
+  .adv-square-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem 0 1.75rem 0;
+    align-items: stretch;
+  
+    @media (min-width: 50em) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  .adv-square-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.45rem;
+    color: inherit;
+    text-decoration: none;
+    height: 100%;
+    min-height: 200px;
+    background-color: rgba(22, 27, 34, 0.6);
+    border: none;
+    border-radius: 8px;
+    padding: 1.25rem 1.35rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  
+    &:hover {
+      transform: translateY(-2px);
+      background-color: #1c2128;
+      border-color: #b44cff;
+      box-shadow: 0 0 16px rgba(180, 76, 255, 0.22), 0 0 8px rgba(57, 229, 140, 0.16);
+    }
+  
+    .adv-card-icon {
+      width: 45px;
+      height: 45px;
+      object-fit: contain;
+    }
+
+    .adv-card-tag {
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 0.74em;
+      font-weight: 600;
+      color: #39e58c;
+      letter-spacing: 0.04em;
+    }
+  
+    h3 {
+      font-family: "IBM Plex Mono", Menlo, Monaco, Consolas, monospace !important;
+      font-size: 1.05em;
+      font-weight: 600;
+      line-height: 1.38;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      border: none;
+    }
+
+    .adv-card-points {
+      margin: 0.2rem 0 0;
+      padding-left: 1.1rem;
+
+      li {
+        margin: 0 0 0.3rem;
+        font-size: 0.82em;
+        line-height: 1.4;
+        color: rgba(255, 255, 255, 0.78);
+      }
+    }
+  }
+  
+  
+  /* Bottom Conversation CTA Bar */
+  .adv-cta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: #161b22;
+    border: none;
+    border-radius: 8px;
+    padding: 1.1rem 1.35rem;
+    margin-top: 1.5rem;
+    scroll-margin-top: 5.5rem;
+  
+    .adv-kicker {
+      display: block;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.72em;
+      color: #39e58c;
+      margin-bottom: 0.2rem;
+    }
+  
+    h3 {
+      font-size: 0.98em;
+      font-weight: 600;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      border: none;
+    }
+  }
+  
+  .adv-cta-btn {
+    display: inline-block;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.82em;
+    font-weight: 700;
+    text-decoration: none !important;
+    padding: 0.55rem 1rem;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #39e58c, #b44cff);
+    color: #05070a !important;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+  
+    &:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 16px rgba(180, 76, 255, 0.4);
+    }
+  }
+
+.sev-banner {
+  display: block;
+  width: 100%;
+  height: 42vh;
+  object-fit: cover;
+  object-position: center 30%;
+  margin: 0 0 1.5rem;
+  border: none;
+  border-radius: 8px;
+  border-left: 3px solid $primary-color;
+}
+
+.sev-intro {
+  border-left: 3px solid $primary-color;
+  padding-left: 1.15rem;
+  margin: 0 0 1.75rem;
+
+  p {
+    margin: 0.45rem 0 0;
+    max-width: 42rem;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.6;
+  }
+}
+
+.sev-kicker {
+  display: block;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: $primary-color;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 0 0 0.55rem;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: #ffffff;
+    }
+  }
+}
+
+.sev-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 0 0 1.75rem;
+
+  @media (min-width: 48em) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sev-card {
+  background-color: none;
+  border: 1px solid rgba($primary-color, 0.24);
+  border-radius: 8px;
+  padding: 1.1rem 1.2rem;
+
+  h2 {
+    margin: 0.4rem 0 0.45rem;
+    padding: 0;
+    border: none;
+    color: #ffffff;
+    font-size: 1.05em;
+    line-height: 1.3;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.5em;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.78);
+  }
+}
+
+.sev-close {
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.78);
+}
+

@@ -3,44 +3,75 @@ title: "Advisory & Services"
 permalink: /advisory/
 layout: single
 author_profile: true
-classes: wide
-toc: true
-toc_label: "Engagements"
-toc_sticky: true
+toc: false
+
+advisory_areas:
+  - id: "security-program-gtm"
+    tag: "SECURITY STRATEGY"
+    title: "Security Program & Product GTM Advisory"
+    icon: /assets/images/advisory/security-program-gtm.png
+    points:
+      - "Security Program Design for Engineering Leaders and CISOs"
+      - "Product go-to-market review"
+      - "AI Security Product Advisory"
+
+  - id: "ai-agentic-security"
+    tag: "AI SECURITY"
+    title: "AI & Agentic Security, Offense & Defense"
+    icon: /assets/images/advisory/ai-agentic-security.png
+    points:
+      - "Offense and Sefense for AI and agentic systems"
+      - "Secure AI Architectures"
+      - "AI Security Programs"
+
+  - id: "security-architecture"
+    tag: "SECURE DESIGN & ARCHITECTURE"
+    title: "Security Architecture & Threat Modeling"
+    icon: /assets/images/advisory/security-architecture.png
+    points:
+      - "Threat Modeling & Programs"
+      - "Security Architecture Review"
+      - "Security Design Review"
+
+  - id: "software-supply-chain"
+    tag: "DEVSECOPS & SECURITY AUTOMATION"
+    title: "Software Supply Chain Security"
+    icon: /assets/images/advisory/software-supply-chain.png
+    points:
+      - "Application Security for Enterprise"
+      - "CI/CD Hardening and Security Automation"
+      - "Product Security Programs "
+
+
 ---
 
 Most security programs stall because security is treated as a reactive gate at the end of delivery rather than an architectural invariant built into the platform. 
 
-I partner with engineering leaders, CISOs, and startup founders to design resilient systems, secure emerging AI and supply chain architectures, and upskill technical teams—grounded in nearly two decades of offensive security research and enterprise platform engineering.
+I partner with Engineering leaders, CISOs, and startup founders to design resilient systems, secure emerging AI and supply chain architectures, and upskill technical teams, grounded in nearly two decades of offensive security research and enterprise platform engineering.
 
----
+
 
 ## Core Advisory Areas
 
-### 1. Security Architecture & Threat Modeling Reviews
-High-leverage architectural guidance for cloud-native platforms, financial/open-banking systems, and high-growth product teams.
-* **System & Platform Architecture Security Reviews:** Deep-dive assessments of trust boundaries, identity flows, secrets management, and multi-tenant isolation.
-* **Actionable Threat Modeling:** Collaborative threat modeling sessions that translate attacker tradecraft into concrete engineering backlog items rather than shelfware PDFs.
-* **Secure-by-Design Paved Paths:** Designing hardened base images, Supply chian paved-road templates, and automated guardrails that make the secure path the default path for developers.
+<div class="adv-square-grid">
+  {% for area in page.advisory_areas %}
+  <a class="adv-square-card" id="{{ area.id }}" href="{{ area.url }}">
+    <img class="adv-card-icon" src="{{ area.icon | relative_url }}" alt="">
+    <span class="adv-card-tag">{{ area.tag }}</span>
+    <h3>{{ area.title }}</h3>
+    {% if area.points %}
+    <ul class="adv-card-points">
+      {% for point in area.points %}
+      <li>{{ point }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </a>
+  {% endfor %}
+</div>
 
-### 2. AI & Agentic System Security
-Securing LLM-powered applications, multi-agent workflows, and internal AI development platforms before they reach production.
-* **Agent & Context Security Architecture:** Threat modeling tool-calling agents, context boundaries, privilege separation, and prompt/data poisoning vectors.
-* **Supply Chain & Model Provenance:** Securing MCP/tool registries, third-party model dependencies, and runtime execution sandboxes.
-* **AI-Assisted Security Automation:** Designing and evaluating agentic workflows for vulnerability triage, asset attribution, and continuous security verification.
 
-### 3. Software Supply Chain & DevSecOps Engineering
-Eliminating build-to-runtime blind spots across CI/CD pipelines and cloud infrastructure.
-* **CI/CD & Artifact Integrity:** Hardening build pipelines, signing attestations, and enforcing cryptographic provenance from commit to production deployment.
-* **Design Baseline Security:** Structuring continuous asset discovery and continuous security automation to shrink zero-day response times from weeks to minutes.
-* **DevSecOps Program Strategy:** Selecting, integrating, and tuning security tooling so engineering teams get high-signal feedback without pipeline fatigue.
 
-### 4. Security Product GTM & Innovation Advisory (For Startups)
-Strategic guidance for early- and growth-stage cybersecurity founders building for enterprise buyers.
-* **Product & Security Org Positioning:** Stress-testing your technical narrative, architecture pitch, and differentiation against real CISO and Security Organization buying criteria.
-* **Design-Partner Readiness:** Identifying missing enterprise invariants (RBAC, auditability, deployment models, telemetry) before customer POCs.
-
----
 
 ## Corporate Training & Workshops
 
@@ -50,26 +81,31 @@ Hands-on, lab-driven technical training tailored for security engineers, platfor
 | :--- | :--- | :--- | :--- |
 | **Applied Security Architecture** | 2-Day Intensive Workshop | Security Engineers, Tech Leads, Cloud Architects | Trust boundaries, threat modeling at scale, identity & zero-trust patterns, resilient platform design |
 | **Securing Cloud & Software Supply Chains** | 2-Day Deep Dive | DevSecOps, Platform & Infrastructure Engineers | Golden image pipelines, build provenance, CI/CD hardening, automated drift remediation |
-| **AI Security for Enterprise** | 1–2 Day Hands-On Lab | AppSec & Blue Team Practitioners | Where, when and how to use AI to boost your Security. Necessary foundations, systems and integrations |
+| [**AI Security for Enterprise**](/advisory/ai-security-for-enterprise/) | 1–2 Day Hands-On Lab | AppSec & Blue Team Practitioners | Where, when and how to use AI to boost your Security. Necessary foundations, systems and integrations |
+
 
 *All workshops can be delivered on-site or remotely and customized to your organization's Tech/AI stack.*
 
----
-
-## Engagement Models
-
-| Model | Best For | Structure |
-| :--- | :--- | :--- |
-| **CONSULTING** | Launching a critical platform, AI agent system, or product ecosystem | **2–4 weeks** — Eg. Focused Architecture Sprint: Rapid architecture & threat model review with prioritized engineering remediation roadmap |
-| **MANAGED CONSULTING** | Scaling startups or enterprises between senior security hires- Eg Virtual CISO, Security Architect Advisory,etc | **Monthly retainer** — Ongoing design reviews, executive advisory, and hands-on mentorship for internal security teams |
-| **Trainings & Workshops** | Leveling up internal security or platform engineering teams | **2-3 days** — Custom lab-based training plus post-workshop architecture Q&A |
-
----
 
 ## Start a Conversation
 
 If you are navigating a complex architectural transition, building an AI platform, or looking to level up your security engineering practice, reach out with a brief note on your context and timeline:
 
-* **Email:** Contact me
-* **LinkedIn:** [linkedin.com/in/neelutripathy](https://www.linkedin.com/in/neelutripathy/){: target="_blank" rel="noopener noreferrer"}
-* **Speaking & Media Inquiries:** Visit the [Speaking](/speaking/) page for conference topics and past talks.
+<div class="adv-cta-bar" id="start-a-conversation">
+  <div>
+    <span class="adv-kicker">&gt;_ MAIL</span>
+    <h3>Work with Me</h3>
+  </div>
+  <a href="mailto:contact@neelutripathy.com?subject=Advisory%20%2F%20Workshop%20Inquiry" class="adv-cta-btn">Start a Conversation →</a>
+</div>
+
+<div class="adv-cta-bar" id="start-a-conversation">
+  <div>
+    <span class="adv-kicker">&gt;_ SOCIALS</span>
+    <h3>DM me on LinkedIn</h3>
+  </div>
+  <a href="https://www.linkedin.com/in/neelutripathy" class="adv-cta-btn">LINKEDIN →</a>
+</div>
+
+<br>
+_**Speaking & Media Inquiries:** Visit the [Speaking](/speaking/) page for conference topics and past talks._

@@ -4,22 +4,6 @@ layout: single
 permalink: /speaking/
 author_profile: true
 classes: wide
-review_boards:
-  - org: "Black Hat Asia"
-    logo: "/assets/images/logos/bh.jpeg"
-    url: "https://blackhat.com/html/review-board-asia.html"
-  - org: "Black Hat EU"
-    url: "https://blackhat.com/html/review-board-europe.html"
-  - org: "BSides Singapore"
-    logo: "/assets/images/logos/bsides-sgp.jpeg"
-    url: "https://bsidessg.org/archive/bsidessg2022/"
-  - org: "NullCon"
-    logo: "/assets/images/logos/nullcon.jpeg"
-    url: "https://nullcon.net/"
-  - org: "Black Hat India"
-    logo: "/assets/images/logos/bh-india.jpeg"
-    url: "https://www.blackhat-india.com/briefings-review-board#Tripathy"
-
 toc: true
 toc_label: "FEATURED TALKS"
 featured_talks:
@@ -63,31 +47,8 @@ other_talks:
     event: "Social Engineering Village"
     title: "Social Engineering Workshop "
     excerpt: "Social Engineering Village session, talks and competition"
-    url: "https://www.youtube.com/watch?v=VIDEO_ID"
+    url: "/communities/sevillage/"
 ---
-
-{% if page.review_boards %}
-<aside class="sidebar__right sticky">
-  <nav class="review-board-card">
-    <h4 class="nav__title">Review Boards & Advisory</h4>
-    <ul class="review-board-list">
-      {% for board in page.review_boards %}
-      <li>
-        {% if board.logo %}
-        <img class="board-logo" src="{{ board.logo | relative_url }}" alt="{{ board.org }}">
-        {% endif %}
-        {% if board.url %}
-        <a class="board-org" href="{{ board.url }}">{{ board.org }}</a>
-        {% else %}
-        <span class="board-org">{{ board.org }}</span>
-        {% endif %}
-        <span class="board-role">{{ board.role }}</span>
-      </li>
-      {% endfor %}
-    </ul>
-  </nav>
-</aside>
-{% endif %}
 
 {% include feature_row id="featured_talks" %}
 
