@@ -1,7 +1,7 @@
 ---
-title: "Speaking & Briefings"
+title: "About Me"
 layout: single
-permalink: /speaking/
+permalink: /about/
 author_profile: true
 ---
 
@@ -13,7 +13,7 @@ For nearly two decades, I’ve lived on both sides of the security equation. I s
 
 I love to explore new frontiers in Security Innovation. I thrive on engaging with fellow security practitioners to exchange ideas and foster collaborative solutions, which is why I host Breakpoint Security Podcast, exploring the real-world engineering and automation behind modern defence.
 
-- **Review Boards:** Black Hat Asia, NullCon, and BSides Singapore.
+- **Review Boards:** Black Hat Asia, Black Hat India, NullCon, and BSides Singapore.
 - **Global Stages:** Primary Trainer at Black Hat USA(BIH), Keynote Speaker at DevSecCon AMER, and speaker at BlackHat Asia, OWASP APAC, c0c0n, Rootconf, BSides Delhi and others..
 - **Ecosystem Builder:** Former Null chapter leader (Mumbai & Bengaluru) and village organizer at NullCon (Social Engg. Village).
 

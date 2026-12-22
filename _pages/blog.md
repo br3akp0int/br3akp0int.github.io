@@ -1,5 +1,5 @@
 ---
-title: "Blog & Perspectives: Hand Crafted"
+title: "Blog & Perspectives"
 layout: home
 permalink: /blog/
 author_profile: true

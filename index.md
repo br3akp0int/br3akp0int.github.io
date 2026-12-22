@@ -22,7 +22,7 @@ sidebar:
 </div>
 Every system breaks at its unexamined assumptions. Early in my career, disassembling binaries, hunting kernel vulnerabilities, and testing trust boundaries, I saw how a single overlooked assumption could unravel an entire perimeter.
 
-Over nearly two decades architecting enterprise platforms, cloud supply chains, and AI agent ecosystems, my focus shifted from finding individual bugs to *eliminating whole classes of failure by design*: self-healing golden images, designing practical software supply chain security automation, and context-aware guardrails for AI platforms, that scale without slowing engineers down.
+Over nearly two decades of product security, architecting enterprise platforms, AI agent ecosystems and driving security programs at Scale , my focus shifted from finding individual bugs to *eliminating whole classes of failure by design*: self-healing golden images, designing practical software supply chain security automation, and context-aware guardrails for AI platforms, that scale without slowing engineers down.
 
 This site is my living notebook, bringing together deep-dive technical writing, conference talks, and conversations with security researchers & practitioners on the **Breakpoint Security Podcast**.
 
