@@ -13,6 +13,10 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
+# Site Settings
+url                      : "https://neelutripathy.com" # your custom domain (no trailing slash)
+baseurl                  : "" # keep empty for a root custom domain
+
 title: BREAKPOINT SECURITY
 email:
 description: >- # this means to ignore newlines until "baseurl:"
